@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  doc2md:
+    build: .
+    network_mode: "host"
+    volumes:
+      - ./app:/app/app
+    environment:
+      - PYTHONUNBUFFERED=1
+    restart: unless-stopped

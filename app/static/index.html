@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doc2MD - Document to Markdown Converter</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Doc2MD</h1>
+            <p>Convert your documents to Markdown instantly.</p>
+        </header>
+
+        <main>
+            <div class="upload-area" id="drop-zone">
+                <div class="icon">📄</div>
+                <h2>Drag & Drop files here</h2>
+                <p>or</p>
+                <input type="file" id="file-input" multiple hidden>
+                <button class="btn" onclick="document.getElementById('file-input').click()">Browse Files</button>
+                <div id="file-info-container">
+                    <div id="file-info"></div>
+                </div>
+            </div>
+
+            <button id="convert-btn" class="btn primary" disabled>Convert to Markdown</button>
+
+            <div id="loading" class="hidden">Converting...</div>
+        </main>
+    </div>
+    <script src="/static/script.js"></script>
+</body>
+
+</html>
